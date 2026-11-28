@@ -1,5 +1,53 @@
-$color1: #452fe2;
+$DarkBlue: #19202D;
+$Grey100: #E7EAEE;
+$Grey200: #CFCFCF;
+$Grey400: #676D7E;
+$Grey500: #48556A;
+$Purple50:#EDE4FF;
+$Purple300:#A775F1;
+$Purple500:#733FC8;
+
+@mixin text-preset-1{
+    font-family: 'Barlow Semi Condensed', 'sans-serif';
+    font-size:20px;
+    font-weight:600;
+    line-height: 120%;
+    letter-spacing: 0px;
+}
+
+@mixin text-preset-2{
+    font-family: 'Barlow Semi Condensed', 'sans-serif';
+    font-size:13px;
+    font-weight:500;
+    line-height: 110%;
+    letter-spacing: 0px;
+}
+
+@mixin text-preset-3{
+    font-family: 'Barlow Semi Condensed', 'sans-serif';
+    font-size:13px;
+    font-weight:500;
+    line-height: 140%;
+    letter-spacing: 0px;
+}
+
+@mixin text-preset-4{
+    font-family: 'Barlow Semi Condensed', 'sans-serif';
+    font-size:11px;
+    font-weight:500;
+    line-height: 110%;
+    letter-spacing: 0px;
+}
+
+$spacing500: 40px;
+$spacing400: 32px;
+$spacing300: 24px;
+$spacing200: 16px;
+$spacing100: 8px;
+$spacing50: 4px;
+
+
 
 body{
-  background-color: $color1;
+  background-color: white;
 }
