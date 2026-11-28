@@ -53,7 +53,7 @@ p.text1 {
 
 p.text2 {
   font-family: "Barlow Semi Condensed", "sans-serif";
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 500;
   line-height: 140%;
   letter-spacing: 0px;
@@ -68,6 +68,9 @@ article {
 }
 
 .card-1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
   grid-area: card1;
   background-color: #733FC8;
   background-image: url("/images/bg-pattern-quotation.svg");
@@ -89,6 +92,9 @@ article {
 }
 
 .card-2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
   grid-area: card2;
   background-color: #48556A;
 }
@@ -106,6 +112,9 @@ article {
 }
 
 .card-3 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
   grid-area: card3;
   background-color: white;
 }
@@ -123,6 +132,9 @@ article {
 }
 
 .card-4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
   grid-area: card4;
   background-color: #19202D;
 }
@@ -140,6 +152,9 @@ article {
 }
 
 .card-5 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
   grid-area: card5;
   background-color: white;
 }
@@ -165,7 +180,7 @@ main {
   grid-template-areas: " card1 " " card2 " " card3 " " card4 " " card5 ";
 }
 
-@media screen and (min-width: 48rem) and (max-width: 64rem) {
+@media screen and (min-width: 48rem) and (max-width: 72rem) {
   main {
     display: grid;
     width: min(92%, 44rem);
@@ -195,7 +210,7 @@ main {
     grid-row: 4/5;
   }
 }
-@media screen and (min-width: 64rem) {
+@media screen and (min-width: 72rem) {
   main {
     width: 90%;
     display: grid;
